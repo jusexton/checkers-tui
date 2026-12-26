@@ -30,13 +30,13 @@ cargo install --path .
 
 ## Controls
 
-| Key | In the menus | In a game |
-|---|---|---|
-| Arrows, `hjkl` or `wasd` | Up and down choose an option | Move the cursor |
-| `Enter` or `Space` | Confirm | Select a piece or a destination |
-| `Esc` | Go back from the difficulty menu | Deselect |
-| `q` | Quit | Leave the game (`y` to confirm, `n` or `Esc` to stay) |
-| `Ctrl+C` | Quit | Quit without confirming |
+| Key                      | In the menus                     | In a game                                             |
+| ------------------------ | -------------------------------- | ----------------------------------------------------- |
+| Arrows, `hjkl` or `wasd` | Up and down choose an option     | Move the cursor                                       |
+| `Enter` or `Space`       | Confirm                          | Select a piece or a destination                       |
+| `Esc`                    | Go back from the difficulty menu | Deselect                                              |
+| `q`                      | Quit                             | Leave the game (`y` to confirm, `n` or `Esc` to stay) |
+| `Ctrl+C`                 | Quit                             | Quit without confirming                               |
 
 Games are not saved.
 
@@ -58,10 +58,10 @@ The computer is stronger the further it looks ahead, counting the turns of both 
 follows exchanges of captures to their end.
 
 | Difficulty | Turns ahead |
-|---|---|
-| Easy | 1 |
-| Medium | 5 |
-| Hard | 10 |
+| ---------- | ----------- |
+| Easy       | 1           |
+| Medium     | 5           |
+| Hard       | 10          |
 
 The computer is deterministic: playing the same turns again gets the same replies.
 
@@ -72,8 +72,8 @@ cargo test
 cargo clippy --all-targets
 ```
 
-| File | Contents |
-|---|---|
-| `src/app.rs` | Screens and keyboard input |
+| File          | Contents                             |
+| ------------- | ------------------------------------ |
+| `src/app.rs`  | Screens and keyboard input           |
 | `src/game.rs` | Turn entry and the computer opponent |
-| `src/ui.rs` | Drawing |
+| `src/ui.rs`   | Drawing                              |
