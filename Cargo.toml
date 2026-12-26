@@ -1,0 +1,12 @@
+[package]
+name = "checkers-tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+checke-rs = "0.2.0"
+ratatui = "0.30.2"
+
+# The computer opponent's search is painfully slow when unoptimized.
+[profile.dev.package.checke-rs]
+opt-level = 3
