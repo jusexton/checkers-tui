@@ -50,7 +50,7 @@ fn draw_main_menu(frame: &mut Frame, selected: usize) {
     });
     draw_menu(
         frame,
-        " Checkers ",
+        " Checkers-tui ",
         items.into(),
         selected,
         "↑/↓ choose · Enter select · q quit",
